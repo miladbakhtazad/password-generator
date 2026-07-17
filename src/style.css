@@ -1,0 +1,5 @@
+@import "tailwindcss";
+@theme {
+  --color-100:#08070B;
+  --color-200:hsl(251, 9%, 53%)
+}

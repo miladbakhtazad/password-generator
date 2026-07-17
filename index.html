@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>password-generator</title>
+  </head>
+  <body class="bg-100 h-screen flex flex-col">
+    <main class="flex flex-col">
+      <h1 class="text-200 flex flex-row justify-center">Passwor Generator</h1>
+      <div class="bg-200 w-[540px] h-[80px] flex flex-row justify-center">
+        <span></span>
+        <button>
+          <img src="icon-copy.svg" alt="" />
+        </button>
+      </div>
+      <div>
+        <div>
+          <p>Charactar Length</p>
+          <span></span>
+        </div>
+        <input type="range" />
+        <div>
+          <label for="">
+            <input type="checkbox" />
+            <p>Include Uppercase Letters</p>
+          </label>
+          <label for="">
+            <input type="checkbox" />
+            <p>Include Lowercase Letters</p>
+          </label>
+          <label for="">
+            <input type="checkbox" />
+            <p>Include Numbers</p>
+          </label>
+          <label for="">
+            <input type="checkbox" />
+            <p>Include Symbols</p>
+          </label>
+        </div>
+        <div>
+          <span>Strength</span>
+          <div>
+            <span></span>
+            <div>
+              
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
